@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fff8fb;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #ffd6e7, #ffeaf3);
+    padding: 15px 25px;
+    border-bottom: 2px solid #ffc2d6;
+    box-shadow: 0 2px 10px rgba(255, 182, 193, 0.2);
+}
+
+.header div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header img {
+    width: 45px;
+    height: 45px;
+}
+
+.header span {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff5e8a;
+}
+
+/* Cart Section */
+.cart-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.cart-section h1 {
+    color: #ff5e8a;
+    margin-bottom: 25px;
+}
+
+/* Table */
+.cart-table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(255, 182, 193, 0.2);
+}
+
+.cart-table th {
+    background: #ffd6e7;
+    color: #444;
+    padding: 15px;
+}
+
+.cart-table td {
+    padding: 15px;
+    border-bottom: 1px solid #f3f3f3;
+}
+
+.cart-table tr:hover {
+    background: #fff5f9;
+}
+
+/* Buttons */
+.clear-cart-btn,
+.checkout-btn {
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    color: white;
+    margin-top: 20px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.clear-cart-btn {
+    background: #ff7a9e;
+}
+
+.clear-cart-btn:hover {
+    transform: translateY(-2px);
+}
+
+.checkout-btn {
+    background: #ff5e8a;
+}
+
+.checkout-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: white;
+    border-top: 2px solid #ffd6e7;
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 0;
+    box-shadow: 0 -2px 10px rgba(255,182,193,0.15);
+}
+
+.bottom-nav a {
+    text-decoration: none;
+    color: #666;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.bottom-nav a:hover {
+    color: #ff5e8a;
+}
+
+.bottom-nav div {
+    text-align: center;
+}
+
+.bottom-nav img {
+    width: 24px;
+    height: 24px;
+}
+
+/* Empty Cart */
+.empty-message {
+    color: #888;
+    padding: 25px;
+}

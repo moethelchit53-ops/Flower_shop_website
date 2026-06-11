@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+
+    <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+
+    <div class="header">
+        <div class="logo">
+    <a href="../index.html">
+        <img src="../images/icon.png" alt="Shop Logo">
+    </a>
+</div>
+    </div>
+
+    <div class="about-us">
+        <p>About Us: We offer the freshest seasonal flowers delivered right to your door. Our mission is to make every moment bloom with beauty!</p>
+    </div>
+
+    <div class="checkout-section">
+        <h2>Checkout</h2>
+
+        <div class="delivery-details">
+
+            <label><strong>Delivery Date:</strong></label><br>
+
+            <!-- Keep all your selects exactly the same -->
+            <!-- Paste your year/month/date/time selects here -->
+
+        </div>
+
+        <table class="checkout-table">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+
+            <tbody id="checkoutTableBody"></tbody>
+        </table>
+
+        <button class="checkout-btn" onclick="window.location.href='order_summary.html'">
+            Checkout
+        </button>
+
+        <button class="back-cart-btn" onclick="goToCart()">
+            Return to Cart
+        </button>
+    </div>
+
+    <script src="styles/checkout.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f8f1f4;
+}
+
+.header {
+    background: #f2d6e3;
+    border-bottom: 2px solid #f5b6cc;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header img {
+    width: 50px;
+    margin-right: 10px;
+}
+
+.header div {
+    display: flex;
+    align-items: center;
+}
+
+.header span {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff5c8a;
+}
+
+.header a {
+    text-decoration: none;
+    color: #ff5c8a;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #ff5c8a;
+    font-weight: bold;
+}
+
+h2 {
+    text-align: center;
+    color: #ff5c8a;
+    font-size: 42px;
+}
+
+.form-section {
+    background: white;
+    border-radius: 25px;
+    padding: 30px;
+    display: flex;
+    gap: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+.sender-info,
+.receiver-info {
+    flex: 1;
+}
+
+h3 {
+    color: #ff5c8a;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 2px solid #f5d0dc;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.btn-group {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    background: #ff5c8a;
+    color: white;
+    cursor: pointer;
+}
+
+.btn.selected {
+    background: #f2d6e3;
+    color: #333;
+}
+
+.anonymous {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.confirm-button {
+    display: block;
+    width: 300px;
+    margin: 40px auto;
+    text-align: center;
+    text-decoration: none;
+    background: #ff5c8a;
+    color: white;
+    padding: 18px;
+    border-radius: 40px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.confirm-button:hover {
+    background: #ff3d73;
+}
+
+@media(max-width:900px) {
+    .form-section {
+        flex-direction: column;
+    }
+}
+
+.back-btn{
+    display:inline-block;
+    padding:12px 22px;
+    background-color:#ff85a2;
+    color:white;
+    text-decoration:none;
+    border:none;
+    border-radius:12px;
+    font-weight:bold;
+    font-size:14px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.back-btn:hover{
+    background-color:#ff6f91;
+}

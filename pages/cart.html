@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart</title>
+
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+
+    <div class="header">
+       <div class="logo">
+    <a href="../index.html">
+        <img src="../images/icon.png" alt="Shop Logo">
+    </a>
+</div>
+    </div>
+
+    <div class="cart-section">
+        <h1>Your Cart</h1>
+
+        <table class="cart-table">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+
+            <tbody id="cartTableBody">
+                <!-- Cart items will be loaded here -->
+            </tbody>
+        </table>
+
+        <button class="clear-cart-btn" onclick="clearCart()">Clear Cart</button>
+        <button class="checkout-btn" onclick="window.location.href='checkout.html'">Checkout</button>
+    </div>
+
+    <div class="bottom-nav">
+        <div><a href="../index.html"><img src="../images/home_icon.png" alt="Home"><br>HOME</a></div>
+        <div><a href="login.html"><img src="../images/account_icon.png" alt="Account"><br>ACCOUNT</a></div>
+        <div><a href="categories.html"><img src="../images/category_icon.png" alt="Category"><br>CATEGORY</a></div>
+        
+    </div>
+
+    <script src="styles/cart.js"></script>
+
+</body>
+</html>

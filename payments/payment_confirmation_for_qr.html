@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Confirmation</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background: #fff5f8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    color: #5c4b51;
+    text-align: center;
+}
+
+.container {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(255, 182, 193, 0.3);
+    max-width: 450px;
+    width: 90%;
+    border: 2px solid #ffd6e0;
+}
+
+.success-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #d63384;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+p {
+    color: #7a6a70;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.home-button {
+    display: inline-block;
+    width: 100%;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #ff85a2, #ff6f91);
+    color: white;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.home-button:hover {
+    background: linear-gradient(135deg, #ff6f91, #ff4f7b);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .success-icon {
+        font-size: 50px;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Success Icon (could also use an image or emoji) -->
+        <div class="success-icon">✔️</div>
+        
+        <h1>Payment Confirmed</h1>
+        <p>Thank you! Your payment has been received successfully.</p>
+        
+        <!-- Button to return to order summary or home page -->
+        <a href="../pages/order_summary.html" class="home-button">Return to Order Summary</a>
+    </div>
+
+</body>
+</html>

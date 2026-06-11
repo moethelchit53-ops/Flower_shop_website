@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">
+            <img src="images/icon.png" alt="User Icon">
+        </div>
+        <a href="pages/register.html"><img src="images/account_icon.png" alt="Account Icon" width="24">Login or Registration</a>
+        <a href="#"><img src="images/track_icon.png" alt="Track Order" width="24">Track Order</a>
+        <a href="pages/chatwithus.html"><img src="images/chat_icon.png" alt="Chat with Us" width="24">Chat with Us</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+        <div class="header">
+            <div>
+                <a href="pages/aboutus.html">About Us</a>
+            </div>
+        </div>
+
+        <div class="flash-sale">
+            FLASH SALE
+            <div class="timer">
+                <div id="hours">05</div>:
+                <div id="minutes">00</div>:
+                <div id="seconds">00</div>
+            </div>
+            <div class="flash-sale-details">
+                <img src="images/sale_product.jpg" alt="Sale Product Image">
+                <div class="sale-price">₱499</div>
+                <button onclick="addToCart('Sale Product', 499)">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="products">
+            <div class="product">
+                <img src="images/sunflower_bouquet.jpg" alt="Sunflower Bouquet" width="100">
+                <p>Sunflower Bouquet<br>₱899</p>
+                <button onclick="addToCart('Sunflower Bouquet', 899)">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="images/tulip_bouquet.jpg" alt="Tulip Bouquet" width="100">
+                <p>Tulip Bouquet<br>₱999</p>
+                <button onclick="addToCart('Tulip Bouquet', 999)">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="images/rose_bouquet.jpg" alt="Rose Bouquet" width="100">
+                <p>Rose Bouquet<br>₱799</p>
+                <button onclick="addToCart('Rose Bouquet', 799)">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="images/daisy_bouquet.jpg" alt="Daisy Bouquet" width="100">
+                <p>Daisy Bouquet<br>₱599</p>
+                <button onclick="addToCart('Daisy Bouquet', 599)">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="images/peony_bouquet.jpg" alt="Peony Bouquet" width="100">
+                <p>Pink Peony Bouquet<br>₱1099</p>
+                <button onclick="addToCart('Pink Peony Bouquet', 1099)">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <div class="bottom-nav">
+        <div><a href="pages/login.html"><img src="images/account_icon.png" alt="Account"><br>ACCOUNT</a></div>
+
+        <div><a href="pages/categories.html"><img src="images/category_icon.png" alt="Category"><br>CATEGORY</a></div>
+
+        <div><a href="pages/cart.html"><img src="images/cart_icon.png" alt="Cart"><br>CART</a></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

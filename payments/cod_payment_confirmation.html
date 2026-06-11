@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You!</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background: #fff5f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #5c4b51;
+    text-align: center;
+}
+
+.container {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 450px;
+    border: 2px solid #ffd6e0;
+    box-shadow: 0 8px 25px rgba(255, 182, 193, 0.3);
+}
+
+h1 {
+    color: #d63384;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #7a6a70;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.home-button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ff85a2, #ff6f91);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.home-button:hover {
+    background: linear-gradient(135deg, #ff6f91, #ff4f7b);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Thank You!</h1>
+        <p>Your order has been confirmed.</p>
+        <p>We appreciate your business and look forward to serving you!</p>
+        
+        <!-- Home Button -->
+        <button class="home-button" onclick="window.location.href='../index.html'">Return to Home</button>
+    </div>
+
+</body>
+</html>

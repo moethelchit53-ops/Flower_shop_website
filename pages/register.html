@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+
+    <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+
+    <a href="../index.html" class="back-link">Back to home</a>
+
+    <div class="account-info" id="accountInfo">
+        Gmail Account: Not Logged In
+    </div>
+
+    <div class="container">
+        <img src="../images/icon.png" alt="logo" width="50" class="logo">
+
+        <form id="registrationForm">
+            <label for="first-name">First Name</label>
+            <input type="text" id="first-name" name="first-name" required>
+
+            <label for="last-name">Last Name</label>
+            <input type="text" id="last-name" name="last-name" required>
+
+            <label for="email">Gmail Account</label>
+            <input type="text" id="email" name="email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <label for="confirm-password">Confirm Password</label>
+            <input type="password" id="confirm-password" name="confirm-password" required>
+
+            <div class="links">
+                <a href="login.html">Already Registered?</a>
+            </div>
+
+            <div class="buttons">
+                <button type="submit" class="button">Submit</button>
+            </div>
+        </form>
+
+        <button class="button logout-button" id="logoutButton" style="display: none;">
+            Logout
+        </button>
+    </div>
+
+    <script src="styles/register.js"></script>
+</body>
+</html>

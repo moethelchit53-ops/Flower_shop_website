@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Summary</title>
+
+    <link rel="stylesheet" href="css/order-summary.css">
+</head>
+<body>
+
+    <div class="header">
+        <div class="logo">
+    <a href="../index.html">
+        <img src="../images/icon.png" alt="Shop Logo">
+    </a>
+</div>
+
+      
+    </div>
+
+    <div class="container">
+       <button class="back-btn" onclick="window.location.href='checkout.html'">
+    Back to Checkout
+</button>
+
+        <h2>Order Summary</h2>
+
+        <div class="form-section">
+
+            <div class="sender-info">
+                <h3>Sender Information</h3>
+
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email">
+
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter your contact number">
+
+                <label>First Name</label>
+                <input type="text" placeholder="First Name">
+
+                <label>Last Name</label>
+                <input type="text" placeholder="Last Name">
+
+                <div class="btn-group">
+                    <button class="btn" id="someoneElseButton" onclick="selectReceiverOption('someone')">
+                        Someone else will receive
+                    </button>
+
+                    <button class="btn" id="selfButton" onclick="selectReceiverOption('self')">
+                        I will receive
+                    </button>
+                </div>
+
+                <label>Note:</label>
+                <textarea placeholder="Add any notes here"></textarea>
+
+                <div class="anonymous">
+                    <input type="checkbox">
+                    <label>Sender Anonymous? Yes, please.</label>
+                </div>
+            </div>
+
+            <div class="receiver-info">
+                <h3>Receiver Information</h3>
+
+                <label>Email</label>
+                <input type="email" placeholder="Enter receiver's email">
+
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter receiver's contact number">
+
+                <label>First Name</label>
+                <input type="text" placeholder="First Name">
+
+                <label>Last Name</label>
+                <input type="text" placeholder="Last Name">
+
+                <label>Address</label>
+                <input type="text" placeholder="Receiver's address">
+
+                <label>Region</label>
+                <select id="region" onchange="updateLocationOptions()">
+                    <option value="">Select Region</option>
+                    <option value="central">Central</option>
+                    <option value="north">North</option>
+                    <option value="northeast">Northeast</option>
+                    <option value="south">South</option>
+                </select>
+
+                <label>Province</label>
+                <select id="province" onchange="updateDistrictOptions()">
+                    <option value="">Select Province</option>
+                </select>
+
+                <label>District</label>
+                <select id="district" onchange="updateSubdistrictOptions()">
+                    <option value="">Select District</option>
+                </select>
+
+                <label>Subdistrict</label>
+                <select id="subdistrict">
+                    <option value="">Select Subdistrict</option>
+                </select>
+            </div>
+
+        </div>
+
+        <a href="payment.html" class="confirm-button">CONFIRM</a>
+
+    </div>
+
+    <script src="styles/order-summary.js"></script>
+
+</body>
+</html>

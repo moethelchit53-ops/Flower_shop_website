@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #fff7fa, #f5f9ff);
+}
+
+/* Back Button */
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: white;
+    color: #ff5e8a;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 12px;
+    font-weight: 600;
+    box-shadow: 0 3px 10px rgba(0,0,0,.1);
+    z-index: 1000;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg,#ffb6c1,#ffd6e0);
+    color: white;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.header p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+/* Products */
+.bouquet-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px 100px;
+}
+
+.bouquet-item {
+    width: 260px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+    text-align: center;
+    transition: .3s;
+}
+
+.bouquet-item:hover {
+    transform: translateY(-8px);
+}
+
+.bouquet-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.bouquet-item p {
+    font-size: 18px;
+    font-weight: 600;
+    color: #444;
+    padding: 15px;
+}
+
+.bouquet-item button {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg,#ff7aa2,#ff5e8a);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.bouquet-item button:hover {
+    opacity: .9;
+}
+
+/* Bottom Nav */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 0;
+    box-shadow: 0 -3px 10px rgba(0,0,0,.08);
+}
+
+.bottom-nav a {
+    text-decoration: none;
+    color: #555;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Banking Options</title>
+
+    <link rel="stylesheet" href="css/mobile_banking.css">
+</head>
+<body>
+
+    <a href="../pages/payment.html" class="back-button">← Back to Payment</a>
+
+    <div class="container">
+        <h1>Mobile Banking</h1>
+
+        <p>Please choose your bank and enter your payment details.</p>
+
+        <p class="info">Make sure the payment amount matches your order total.</p>
+
+        <label for="bank-select">Select Your Bank:</label>
+        <select id="bank-select" required>
+            <option value="">-- Select Bank --</option>
+            <option value="scb">Siam Commercial Bank (SCB)</option>
+            <option value="kbank">Kasikorn Bank (K-Bank)</option>
+            <option value="bbl">Bangkok Bank (BBL)</option>
+            <option value="krungsri">Bank of Ayudhya (Krungsri)</option>
+            <option value="ktb">Krung Thai Bank (KTB)</option>
+            <option value="tmb">TMB Thanachart Bank</option>
+            <option value="true">TrueMoney Wallet</option>
+        </select>
+
+        <label for="account-number">Bank Account Number:</label>
+        <input type="text"
+               id="account-number"
+               placeholder="Enter your bank account number"
+               required>
+
+        <label for="amount">Amount</label>
+        <input type="number"
+               id="amount"
+               placeholder="Enter amount"
+               required>
+
+        <p class="info">
+            Make sure the amount matches the total in your cart!
+        </p>
+
+        <a href="payment_confirmation.html"
+           class="confirm-button"
+           id="confirm-button">
+            Confirm Payment
+        </a>
+    </div>
+
+    <script src="styles/mobile_banking.js"></script>
+
+</body>
+</html>
